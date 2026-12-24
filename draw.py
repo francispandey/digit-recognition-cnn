@@ -39,7 +39,7 @@ def preprocess(canvas):
     top, left = (28 - new_h) // 2, (28 - new_w) // 2
     image[top:top + new_h, left:left + new_w] = digit
 
-    # Shift so that the centre of mass is in the middle, as in MNIST
+   
     m = cv2.moments(image)
     dx = 13.5 - m["m10"] / m["m00"]
     dy = 13.5 - m["m01"] / m["m00"]
