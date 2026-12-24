@@ -7,7 +7,7 @@ Draw a digit from 0 to 9 and a convolutional neural network (CNN) predicts which
 - Draw and erase on a grid with the mouse
 - Live prediction with a probability for each digit
 - Preview of the 28×28 image the model receives
-- Training data augmentation (small rotations, shifts and scaling)
+
 
 
 ## Setup
