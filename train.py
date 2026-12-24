@@ -11,6 +11,7 @@ HERE = Path(__file__).parent
 EPOCHS = 5
 
 
+#loss and Adam
 def main():
     normalize = transforms.Normalize((0.1307,), (0.3081,))
     # Small random rotations, shifts and resizing, so that the model

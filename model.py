@@ -2,6 +2,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
+#structure
 
 class CNN(nn.Module):
     def __init__(self):
@@ -13,8 +14,8 @@ class CNN(nn.Module):
         self.fc2 = nn.Linear(128, 10)
 
     def forward(self, x):                        
-        x = self.pool(F.relu(self.conv1(x)))    
+        x = self.pool(F.relu(self.conv1(x)))   #feature extraction happens here: two rounds of conv, relU and max pooling 
         x = self.pool(F.relu(self.conv2(x)))    
-        x = torch.flatten(x, 1)                  
-        x = F.relu(self.fc1(x))
+        x = torch.flatten(x, 1)                  #flattening aka  reshapes the features to a list
+        x = F.relu(self.fc1(x))                  #linear layers turns the features into 10 scores
         return self.fc2(x)                       # [B, 10] raw scores

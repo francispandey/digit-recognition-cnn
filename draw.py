@@ -8,6 +8,8 @@ import torch
 
 from model import CNN
 
+#trained weights usage
+
 CELL = 20                 # screen pixels per grid cell
 CANVAS = 28 * CELL        # 560 x 560 drawing area
 PANEL = 300
